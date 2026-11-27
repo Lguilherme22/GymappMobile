@@ -1,6 +1,6 @@
 # Pulso — acompanhamento de treinos
 
-**Projeto acadêmico individual**
+**Projeto acadêmico**
 
 - **Alunos:** Luis Guilherme Barros Rosa e Matheus Lucas
 - **Tema:** cadastro e acompanhamento de treinos de academia
