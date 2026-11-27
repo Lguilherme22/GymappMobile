@@ -45,6 +45,3 @@ npm run web
 - `package.json` — dependências e comandos.
 
 
-## Entrega
-
-O arquivo `prints/telas-do-aplicativo.pdf` contém capturas das telas Início, Novo treino e Histórico. O ZIP de código-fonte inclui os arquivos do projeto e essas capturas; dependências instaladas (`node_modules`) não são incluídas.
