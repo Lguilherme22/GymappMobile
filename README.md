@@ -43,7 +43,7 @@ npm run web
 - `App.js` — telas, navegação, formulário, lista e persistência.
 - `app.json` — configuração do aplicativo Expo.
 - `package.json` — dependências e comandos.
-- `prints/` — capturas das três telas incluídas no documento PDF de entrega.
+
 
 ## Entrega
 
