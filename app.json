@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Pulso",
+    "slug": "pulso-treinos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#10120F"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.pulso.treinos",
+      "adaptiveIcon": {
+        "backgroundColor": "#10120F"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
